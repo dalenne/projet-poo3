@@ -2,8 +2,8 @@
 
 ## Contexte
 
-Ce projet a été réalisé dans le cadre du cours POO3 pendant la L2 en binôme.
-L’objectif était de réaliser notre premier vrai projet en programmation orientée objet en binôme, en utilisant Java Swing pour l’interface graphique.
+Ce projet a été réalisé dans le cadre du cours POO3 pendant la L2 en binôme de novembre 2023 à janvier 2024.  
+L’objectif était de réaliser notre premier vrai projet en programmation orientée objet en binôme, en utilisant Java Swing pour l’interface graphique.  
 
 L’accent était mis sur l’apprentissage de concepts clés de la POO :
 
